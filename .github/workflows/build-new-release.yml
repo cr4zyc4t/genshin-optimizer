@@ -59,7 +59,16 @@ jobs:
       - name: Create Deploy PR
         run: |
           git fetch origin gh-pages --depth=1
-          git worktree add ../gh-pages gh-pages --no-checkout
+          git worktree add --detach ../gh-pages origin/gh-pages
+          shopt -s dotglob nullglob
+          for entry in ../gh-pages/*; do
+            name="$(basename "$entry")"
+            if [[ "$name" == ".git" || "$name" == "beta" || "$name" =~ ^[0-9]+$ ]]; then
+              continue
+            fi
+            rm -rf -- "$entry"
+          done
+          shopt -u dotglob nullglob
           cp -rT dist/apps/frontend ../gh-pages
           cd ../gh-pages
           git add --all .
