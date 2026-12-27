@@ -92,6 +92,7 @@
   "MasterKey": "Chave Mestra",
   "ForgedByTheGoldenMelody": "Forjada pela Lei Dourada",
   "BladeOfAtonement": "Lâmina da Redenção",
+  "BlazingLionfang": "Presa do Leão Ardente",
   "SkywardPride": "Orgulho Celestial",
   "WolfsGravestone": "Túmulo do Lobo",
   "SongOfBrokenPines": "Canção dos Pinhos",
@@ -103,6 +104,7 @@
   "AThousandBlazingSuns": "Mil Sóis Ardentes",
   "GestOfTheMightyWolf": "Balada do Poderoso Lobo",
   "ATeaspoonOfTranscendence": "Chave da Transcendência",
+  "TorrentsOfSpring": "Maré da Primavera",
   "BeginnersProtector": "Protetor de Iniciante",
   "IronPoint": "Ponta de Ferro",
   "WhiteTassel": "Borla Branca",
@@ -201,6 +203,7 @@
   "NocturnesCurtainCall": "Cortinas Noturnas",
   "AngelosHeptades": "Os Sete Éditos da Poeira e Luz",
   "HymnOfTheMaelstrom": "Cântico Rodopiante",
+  "StarsealedEdict": "Ordens Canônicas Estelares",
   "HuntersBow": "Arco do Caçador",
   "SeasonedHuntersBow": "Arco do Caçador Experiente",
   "RavenBow": "Arco de Corvo",
@@ -251,5 +254,6 @@
   "AstralVulturesCrimsonPlumage": "Plumagem Escarlate do Abutre Astral",
   "TheDaybreakChronicles": "As Crônicas do Amanhecer",
   "GoldenFrostboundOath": "Ramo Dourado do Juramento Gelado",
+  "Silverdawn": "Aurora Prateada",
   "QuantumCatalyst": "Quantum Cat-alyst"
 }

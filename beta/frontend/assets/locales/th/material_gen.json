@@ -341,6 +341,9 @@
   "CelebrationChronalNexus": {
     "name": "Celebration Chronal Nexus"
   },
+  "OdeOfAspiration": {
+    "name": "ภาวนาปรารถนา"
+  },
   "PyroSigil": {
     "name": "Pyro Sigil"
   },
@@ -406,6 +409,15 @@
   },
   "ExpeditionInsights": {
     "name": "บันทึกทัศนาจร"
+  },
+  "EasternThreatSuppression": {
+    "name": "ค่าลดทอนภัยคุกคามทางตะวันออก"
+  },
+  "CentralThreatSuppression": {
+    "name": "ค่าลดทอนภัยคุกคามทางตอนกลาง"
+  },
+  "NorthernThreatSuppression": {
+    "name": "ค่าลดทอนภัยคุกคามทางเหนือ"
   },
   "MemoryOfEternalFlames": {
     "name": "Memory of Eternal Flames"
@@ -1199,14 +1211,26 @@
   "Sandrone": {
     "name": "Sandrone"
   },
+  "Mitya": {
+    "name": "Mitya"
+  },
+  "Valeriy": {
+    "name": "Valeriy"
+  },
   "Vodyanitsa": {
     "name": "Vodyanitsa"
   },
   "Vesna": {
     "name": "Vesna"
   },
+  "Danica": {
+    "name": "Danica"
+  },
   "Alyosha": {
     "name": "Alyosha"
+  },
+  "Anastasya": {
+    "name": "Anastasya"
   },
   "Odette": {
     "name": "Odette"
@@ -1307,14 +1331,26 @@
   "SandronesStellaFortuna": {
     "name": "ดวงดาวแห่งชีวิตของ Sandrone"
   },
+  "MityasStellaFortuna": {
+    "name": "ดวงดาวแห่งชีวิตของ Mitya"
+  },
+  "ValeriysStellaFortuna": {
+    "name": "ดวงดาวแห่งชีวิตของ Valeriy"
+  },
   "VodyanitsasStellaFortuna": {
     "name": "ดวงดาวแห่งชีวิตของ Vodyanitsa"
   },
   "VesnasStellaFortuna": {
     "name": "ดวงดาวแห่งชีวิตของ Vesna"
   },
+  "DanicasStellaFortuna": {
+    "name": "ดวงดาวแห่งชีวิตของ Danica"
+  },
   "AlyoshasStellaFortuna": {
     "name": "ดวงดาวแห่งชีวิตของ Alyosha"
+  },
+  "AnastasyasStellaFortuna": {
+    "name": "ดวงดาวแห่งชีวิตของ Anastasya"
   },
   "OdettesStellaFortuna": {
     "name": "ดวงดาวแห่งชีวิตของ Odette"
@@ -3800,6 +3836,12 @@
   "EtherwingMoth": {
     "name": "Etherwing Moth"
   },
+  "FairyWormwood": {
+    "name": "Fairy Wormwood"
+  },
+  "Kristallfold": {
+    "name": "Kristallfold"
+  },
   "FrostfairyFlower": {
     "name": "Frostfairy Flower"
   },
@@ -3823,6 +3865,9 @@
   },
   "Lumifluorite": {
     "name": "Lumifluorite"
+  },
+  "Lanternberry": {
+    "name": "Lanternberry"
   },
   "BirchWood": {
     "name": "ไม้เบิร์ช"
@@ -9443,6 +9488,24 @@
   "RecipeMors": {
     "name": "สูตรอาหาร: Mors"
   },
+  "RecipeChickenKitezhgrad": {
+    "name": "สูตรอาหาร: Chicken Kitezhgrad"
+  },
+  "RecipeCaviarBlini": {
+    "name": "สูตรอาหาร: Caviar Blini"
+  },
+  "RecipeSolyanka": {
+    "name": "สูตรอาหาร: Solyanka"
+  },
+  "RecipeSnowyNocturne": {
+    "name": "สูตรอาหาร: Snowy Nocturne"
+  },
+  "RecipeBerryCrumbleRoll": {
+    "name": "สูตรอาหาร: Berry Crumble Roll"
+  },
+  "RecipeTeaPartyPreludeLuckyLatte": {
+    "name": "สูตรอาหาร: Tea Party Prelude: Lucky Latte"
+  },
   "CraftedItems": {
     "name": "ไอเทมจากการสร้าง"
   },
@@ -10061,6 +10124,15 @@
   "CoiledCoreOfLife": {
     "name": "Coiled Core of Life"
   },
+  "SnowbornHeartshard": {
+    "name": "Snowborn Heartshard"
+  },
+  "SnowbornMirrorheart": {
+    "name": "Snowborn Mirrorheart"
+  },
+  "SnowbornHeartOfIgnorance": {
+    "name": "Snowborn Heart of Ignorance"
+  },
   "HurricaneSeed": {
     "name": "Hurricane Seed"
   },
@@ -10336,6 +10408,21 @@
   },
   "VagabondsCrackedArmor": {
     "name": "Vagabond's Cracked Armor"
+  },
+  "ShatteredStabilityAnchor": {
+    "name": "Shattered Stability Anchor"
+  },
+  "EffulgentIllusionsArmor": {
+    "name": "Effulgent Illusion's Armor"
+  },
+  "EffulgentIllusionsCrown": {
+    "name": "Effulgent Illusion's Crown"
+  },
+  "EffulgentIllusionsEssence": {
+    "name": "Effulgent Illusion's Essence"
+  },
+  "DamagedFlint": {
+    "name": "Damaged Flint"
   },
   "TileOfDecarabiansTower": {
     "name": "Tile of Decarabian's Tower"
@@ -14519,8 +14606,17 @@
   "RequestToExpandVIPRoom": {
     "name": "คำขอขยายห้องรับรองวีไอพี"
   },
+  "WorksiteKey": {
+    "name": "กุญแจพื้นที่ทำงาน"
+  },
   "HighLevelAccessCard": {
     "name": "บัตรอนุญาตระดับสูง"
+  },
+  "PowerModule": {
+    "name": "โมดูลจ่ายพลังงาน"
+  },
+  "TreeheartPrism": {
+    "name": "ปริซึมแห่งแก่นพฤกษา"
   },
   "ConstructAppearanceFlutterwing": {
     "name": "รูปลักษณ์สิ่งประดิษฐ์ - ผีเสื้อลม"
@@ -14531,8 +14627,131 @@
   "VodyanitsasGift": {
     "name": "ของขวัญของ Vodyanitsa"
   },
+  "PreciousPearl": {
+    "name": "ไข่มุกราคาแพง"
+  },
+  "OrdinaryJewelryBox": {
+    "name": "กล่องเครื่องประดับแสนธรรมดา"
+  },
+  "MaryyushkasTreasuredGem": {
+    "name": "อัญมณีล้ำค่าของ Maryyushka"
+  },
+  "TheCellarForgesHeirloomVintage": {
+    "name": "สุราตกทอดของ \"โรงหลอมศิลาใต้ดิน\""
+  },
+  "OneinaHundredOre": {
+    "name": "แร่หายากที่มีเพียงหนึ่งในร้อย"
+  },
+  "ExquisitelyCraftedGlasses": {
+    "name": "แว่นตาสุดประณีต"
+  },
+  "SomeonesHeadscarf": {
+    "name": "ผ้าโพกหัวของใครบางคน"
+  },
+  "FinelyCraftedSuitcase": {
+    "name": "กระเป๋าเดินทางสุดพิถีพิถัน"
+  },
+  "OldBowlerHat": {
+    "name": "หมวกทรงกลมใบเก่า"
+  },
+  "DelicateCorsage": {
+    "name": "เข็มกลัดดอกไม้แสนสวย"
+  },
+  "NotesOnNovokitezhgrad": {
+    "name": "บันทึกประสบการณ์ใน Novokitezhgrad"
+  },
   "OkurovTownSewerSystemDesignPlan": {
     "name": "แผนการออกแบบท่อระบายน้ำใต้ดินเมือง Okurov"
+  },
+  "BorschtRecommendedByButurlina": {
+    "name": "Borscht ที่ Buturlina แนะนำ"
+  },
+  "SmokedSausageRecommendedByButurlina": {
+    "name": "ไส้กรอกรมควันที่ Buturlina แนะนำ"
+  },
+  "ZharkoyeRecommendedByIliana": {
+    "name": "Zharkoye ที่ Iliana แนะนำ"
+  },
+  "ColorfulCrystal": {
+    "name": "ผลึกสีสันตระการตา"
+  },
+  "PremiumAccessoryCustomizationBox": {
+    "name": "กล่องเครื่องประดับล้ำค่าแบบสั่งทำ"
+  },
+  "StardustTrailFieryGleam": {
+    "name": "วิถีคมดารา - รัศมีเพลิง"
+  },
+  "StardustTrailFieryGleamSigil": {
+    "name": "วิถีคมดารา - ผนึกนภารัศมีเพลิง"
+  },
+  "RemnantIncenseGuideTeploOasis": {
+    "name": "Remnant Incense Guide - โอเอซิส Teplo"
+  },
+  "RemnantIncenseGuideNovokitezhgrad": {
+    "name": "Remnant Incense Guide - Novokitezhgrad"
+  },
+  "DanicasSpecialTeaAndTreats": {
+    "name": "ของว่างสูตรพิเศษของ Danica"
+  },
+  "ClueImageMinecart": {
+    "name": "ภาพเบาะแส: รถขนแร่"
+  },
+  "ClueImageFurnaceAsh": {
+    "name": "ภาพเบาะแส: เถ้าเตาเผา"
+  },
+  "SplendidGiftBox": {
+    "name": "กล่องของขวัญสุดวิเศษ"
+  },
+  "PortablePalaceMaidSpecialTrainingProgramCalendar": {
+    "name": "ตารางกำหนดการ \"แผนการฝึกพิเศษสำหรับสาวใช้ในราชสำนัก\" ฉบับพกพา"
+  },
+  "PalaceMaidSpecialTrainingProgram": {
+    "name": "แผนการฝึกพิเศษสำหรับสาวใช้ในราชสำนัก"
+  },
+  "MorozovasNotes": {
+    "name": "บันทึกของ Morozova"
+  },
+  "PostelnitskayaCourtHousekeepingManual": {
+    "name": "คู่มือการดูแลงานบ้านงานเรือนภายในราชสำนัก Postelnitskaya"
+  },
+  "LetterCopy": {
+    "name": "สำเนาจดหมาย"
+  },
+  "SuspiciousAdvertisement": {
+    "name": "โฆษณาที่น่าสงสัย"
+  },
+  "BetweenTheNewspaperPages": {
+    "name": "ระหว่างหน้าหนังสือพิมพ์"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementI": {
+    "name": "ประวัติศาสตร์ Snezhnaya ฉบับเพิ่มเติม (I)"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementII": {
+    "name": "ประวัติศาสตร์ Snezhnaya ฉบับเพิ่มเติม (II)"
+  },
+  "GeneralHistoryOfSnezhnayaSupplementIII": {
+    "name": "ประวัติศาสตร์ Snezhnaya ฉบับเพิ่มเติม (III)"
+  },
+  "BelyiAndChernyi": {
+    "name": "ขาวและดำ"
+  },
+  "HeartOfTheAbyssalBeast": {
+    "name": "หัวใจแห่งอสูรห้วงลึก"
+  },
+  "CaseRecordI": {
+    "name": "แฟ้มคดี (I)"
+  },
+  "CaseRecordII": {
+    "name": "แฟ้มคดี (II)"
+  },
+  "CaseRecordIII": {
+    "name": "แฟ้มคดี (III)"
+  },
+  "CaseRecordIV": {
+    "name": "แฟ้มคดี (IV)"
+  },
+  "ALetterFromTheFatui": {
+    "name": "จดหมายจาก Fatui"
   },
   "TearsAmongTheStars": {
     "name": "น้ำตาแห่งดวงดาว"
@@ -14542,6 +14761,12 @@
   },
   "MoonPrayerBlossomFromColumbina": {
     "name": "ดอกไม้จันทราธิษฐานที่ Columbina มอบให้คุณ"
+  },
+  "MemoriesBeforeDawn": {
+    "name": "ความทรงจำก่อน \"รุ่งอรุณ\""
+  },
+  "OrbOfFulfilledWishes": {
+    "name": "ลูกแก้วสมปรารถนา"
   },
   "SilkFlowerSeed": {
     "name": "Silk Flower Seed"
@@ -14689,6 +14914,12 @@
   },
   "SnowballFlowerSeed": {
     "name": "Snowball Flower Seed"
+  },
+  "FairyWormwoodSeed": {
+    "name": "Fairy Wormwood Seed"
+  },
+  "KristallfoldSpore": {
+    "name": "Kristallfold Spore"
   },
   "Medaka": {
     "name": "Medaka"
@@ -14983,6 +15214,99 @@
   },
   "VodyanitsaThemedIceCream": {
     "name": "ไอศกรีม: Vodyanitsa"
+  },
+  "SuspiciousChickenKitezhgrad": {
+    "name": "Chicken Kitezhgrad รสประหลาด"
+  },
+  "ChickenKitezhgrad": {
+    "name": "Chicken Kitezhgrad"
+  },
+  "DeliciousChickenKitezhgrad": {
+    "name": "Chicken Kitezhgrad แสนอร่อย"
+  },
+  "SuspiciousCaviarBlini": {
+    "name": "Caviar Blini รสประหลาด"
+  },
+  "CaviarBlini": {
+    "name": "Caviar Blini"
+  },
+  "DeliciousCaviarBlini": {
+    "name": "Caviar Blini แสนอร่อย"
+  },
+  "SuspiciousSolyanka": {
+    "name": "Solyanka รสประหลาด"
+  },
+  "Solyanka": {
+    "name": "Solyanka"
+  },
+  "DeliciousSolyanka": {
+    "name": "Solyanka แสนอร่อย"
+  },
+  "SuspiciousSnowyNocturne": {
+    "name": "Snowy Nocturne รสประหลาด"
+  },
+  "SnowyNocturne": {
+    "name": "Snowy Nocturne"
+  },
+  "DeliciousSnowyNocturne": {
+    "name": "Snowy Nocturne แสนอร่อย"
+  },
+  "EnergyReplenishingMeal": {
+    "name": "\"Energy-Replenishing Meal\""
+  },
+  "EmergencyBarricade": {
+    "name": "\"Emergency Barricade\""
+  },
+  "MityasIceCream": {
+    "name": "ไอศกรีม: Mitya"
+  },
+  "ValeriysIceCream": {
+    "name": "ไอศกรีม: Valeriy"
+  },
+  "RoyalRimecurrantIceCream": {
+    "name": "Rimecurrant Ice Cream ชาววัง"
+  },
+  "RoyalMedovik": {
+    "name": "Medovik ชาววัง"
+  },
+  "RoyalSnowrealmOkroshkas": {
+    "name": "Snowrealm Okroshkas ชาววัง"
+  },
+  "RoyalSnowballBloomsAtopSnowfields": {
+    "name": "Snowball Blooms Atop Snowfields ชาววัง"
+  },
+  "RoyalCaviarBlini": {
+    "name": "Caviar Blini ชาววัง"
+  },
+  "GraceOfEverwinter": {
+    "name": "Grace of Everwinter"
+  },
+  "OrderOfTheMorning": {
+    "name": "Order of the Morning"
+  },
+  "SuspiciousBerryCrumbleRoll": {
+    "name": "Berry Crumble Roll รสประหลาด"
+  },
+  "BerryCrumbleRoll": {
+    "name": "Berry Crumble Roll"
+  },
+  "DeliciousBerryCrumbleRoll": {
+    "name": "Berry Crumble Roll แสนอร่อย"
+  },
+  "AnastasyaThemedIceCream": {
+    "name": "ไอศกรีม: Anastasya"
+  },
+  "DanicaThemedIceCream": {
+    "name": "ไอศกรีม: Danica"
+  },
+  "SuspiciousTeaPartyPreludeLuckyLatte": {
+    "name": "Tea Party Prelude: Lucky Latte รสประหลาด"
+  },
+  "TeaPartyPreludeLuckyLatte": {
+    "name": "Tea Party Prelude: Lucky Latte"
+  },
+  "DeliciousTeaPartyPreludeLuckyLatte": {
+    "name": "Tea Party Prelude: Lucky Latte แสนอร่อย"
   },
   "WingsOfFirstFlight": {
     "name": "Wings of First Flight"
@@ -15707,6 +16031,30 @@
   "RadiantSpincrystalALetterFromTheWindIV": {
     "name": "Radiant Spincrystal - \"A Letter from the Wind: IV\""
   },
+  "RadiantSpincrystal201": {
+    "name": "Radiant Spincrystal 201"
+  },
+  "RadiantSpincrystal202": {
+    "name": "Radiant Spincrystal 202"
+  },
+  "RadiantSpincrystal203": {
+    "name": "Radiant Spincrystal 203"
+  },
+  "RadiantSpincrystal204": {
+    "name": "Radiant Spincrystal 204"
+  },
+  "RadiantSpincrystal205": {
+    "name": "Radiant Spincrystal 205"
+  },
+  "RadiantSpincrystal206": {
+    "name": "Radiant Spincrystal 206"
+  },
+  "RadiantSpincrystal207": {
+    "name": "Radiant Spincrystal 207"
+  },
+  "RadiantSpincrystal208": {
+    "name": "Radiant Spincrystal 208"
+  },
   "LanternFiber": {
     "name": "Lantern Fiber"
   },
@@ -15817,6 +16165,9 @@
   },
   "TeaScentedTassel": {
     "name": "Tea-Scented Tassel"
+  },
+  "CondensedCrystallum": {
+    "name": "Condensed Crystallum"
   },
   "FalconsDance": {
     "name": "Falcon's Dance"
@@ -16853,6 +17204,30 @@
   "TravelNotesMoontrace": {
     "name": "บันทึก - ย้อนรอยจันทรา"
   },
+  "MityaScarf": {
+    "name": "Mitya - ผ้าพันคอ"
+  },
+  "ValeriyRank": {
+    "name": "Valeriy - ยศตำแหน่ง"
+  },
+  "SnezhnayaSnowWings": {
+    "name": "Snezhnaya - ปีกหิมะ"
+  },
+  "AchievementStillness": {
+    "name": "ความสำเร็จ - เงียบสงัด"
+  },
+  "TravelNotesSacredSpirit": {
+    "name": "บันทึก - วิญญาณศักดิ์สิทธิ์"
+  },
+  "AnastasyaMiracle": {
+    "name": "Anastasya - ปาฏิหาริย์"
+  },
+  "DanicaHaven": {
+    "name": "Danica - พักพิง"
+  },
+  "TravelNotesBequeathedBounty": {
+    "name": "บันทึก - ของตกทอด"
+  },
   "EchoDandelionKnight": {
     "name": "เอฟเฟกต์วิ่ง - อัศวิน Dandelion"
   },
@@ -16921,6 +17296,12 @@
   },
   "EchoVigilantYaksha": {
     "name": "เอฟเฟกต์วิ่ง - ยักษาผู้พิทักษ์"
+  },
+  "EchoArdentFlamesForgeTheSoul": {
+    "name": "เอฟเฟกต์วิ่ง - เปลวเพลิงหลอมวิญญาณ"
+  },
+  "EchoAstuteAmusement": {
+    "name": "เอฟเฟกต์วิ่ง - ยิ้มเล่ห์กลยลโลกา"
   },
   "FaintGlow": {
     "name": "แสงอ่อนจาง"
@@ -17309,8 +17690,17 @@
   "AMiniTrolleyProblem": {
     "name": "ปัญหารถไฟจิ๋ว"
   },
+  "PowerFramingKamera": {
+    "name": "กล่องถ่ายรูป \"หยุดเวลา\""
+  },
   "PrimaDonnasSong": {
     "name": "เพลงขับขานของพรีมาดอนนา"
+  },
+  "MityasAccessoryBox": {
+    "name": "กล่องเครื่องประดับของ Mitya"
+  },
+  "ASmallGiftForDanica": {
+    "name": "ของขวัญเล็ก ๆ ที่ Danica ได้รับ"
   },
   "InstructionsAnemoculusResonanceStone": {
     "name": "คู่มือ: Anemoculus Resonance Stone"
@@ -17519,6 +17909,9 @@
   "SphereOfFleetingShadow": {
     "name": "\"กลไกฉายเงาพราย\""
   },
+  "WinterlightFrostpane": {
+    "name": "บัญชรเหมันต์ทอแสง"
+  },
   "TheMountainCloudsLetDownGoldenRain": {
     "name": "เมฆโปรยปรายสายฝนสีทอง"
   },
@@ -17609,6 +18002,30 @@
   "AshamezsThunderSight": {
     "name": "Ashamez's Thunder: ศูนย์เล็ง"
   },
+  "SosrukosFlameMuzzle": {
+    "name": "Sosruko's Flame: ปากกระบอกปืน"
+  },
+  "SosrukosFlameAmmoFeed": {
+    "name": "Sosruko's Flame: ซองกระสุน"
+  },
+  "SosrukosFlameGunstock": {
+    "name": "Sosruko's Flame: พานท้าย"
+  },
+  "SosrukosFlameGunsight": {
+    "name": "Sosruko's Flame: ศูนย์เล็ง"
+  },
+  "ApsatsMountainHuntGunsight": {
+    "name": "Apsat's Mountain Hunt: ศูนย์เล็ง"
+  },
+  "ApsatsMountainHuntAmplifier": {
+    "name": "Apsat's Mountain Hunt: แอมพลิไฟเออร์"
+  },
+  "ApsatsMountainHuntCirculator": {
+    "name": "Apsat's Mountain Hunt: อุปกรณ์หมุนเวียน"
+  },
+  "ApsatsMountainHuntAction": {
+    "name": "Apsat's Mountain Hunt: ลูกเลื่อนปืน"
+  },
   "ConstructAppearanceJackFrost": {
     "name": "รูปลักษณ์สิ่งประดิษฐ์ - แจ็คฟรอสต์"
   },
@@ -17623,6 +18040,12 @@
   },
   "ConstructAppearanceTheTides": {
     "name": "รูปลักษณ์สิ่งประดิษฐ์ - กระแสน้ำ"
+  },
+  "ConstructAppearanceSnowman": {
+    "name": "รูปลักษณ์สิ่งประดิษฐ์ - ตุ๊กตาหิมะ"
+  },
+  "ConstructAppearanceSnowflake": {
+    "name": "รูปลักษณ์สิ่งประดิษฐ์ - เกล็ดหิมะ"
   },
   "UpbeatEncouragement": {
     "name": "แจกความสดใส"
@@ -18047,6 +18470,36 @@
   "EagerlyWaiting": {
     "name": "ตั้งตารอคอย"
   },
+  "HuggingLumi": {
+    "name": "โอบกอด Lumi"
+  },
+  "ReadyToGo": {
+    "name": "เตรียมตัวออกเดินทาง"
+  },
+  "EnjoyingTea": {
+    "name": "จิบชาสบายอารมณ์"
+  },
+  "ExpertGuidance": {
+    "name": "อธิบายแบบมืออาชีพ"
+  },
+  "TimeToWork": {
+    "name": "ช่วงเวลาทำงาน"
+  },
+  "ComfortingTheClerk": {
+    "name": "ปลอบพนักงานร้าน"
+  },
+  "DignifiedPoise": {
+    "name": "ท่วงท่าสง่างาม"
+  },
+  "CasualStretches": {
+    "name": "ออกกำลังกายเบา ๆ"
+  },
+  "FeathermoonRingDance": {
+    "name": "ระบำบ่วงสะบั้นจันทรา"
+  },
+  "AdeptalCountenance": {
+    "name": "ท่วงท่าแห่งเซียน"
+  },
   "FantasticalMarvel": {
     "name": "มายาลวงตาพิศวง"
   },
@@ -18121,6 +18574,9 @@
   },
   "DovefeatherMoondew": {
     "name": "ขนพิราบพราวหยาดจันทรา"
+  },
+  "FloatingLotusListeningSpring": {
+    "name": "สดับธารชมบัว"
   },
   "VigorousYapping": {
     "name": "พูดคุยอย่างคึกคัก"
@@ -18707,6 +19163,18 @@
   "ElkWithFangedAntlers": {
     "name": "Elk With Fanged Antlers"
   },
+  "OdeToAscension": {
+    "name": "Ode to Ascension"
+  },
+  "ForNoneMayTakeFromUsOurFreedomOfSong": {
+    "name": "\"For None May Take From Us Our Freedom of Song\""
+  },
+  "DawnsReturn": {
+    "name": "Dawn's Return"
+  },
+  "MasterAdventurer": {
+    "name": "Master Adventurer"
+  },
   "MagicGuide": {
     "name": "Magic Guide"
   },
@@ -19058,6 +19526,9 @@
   "RecollectionOfDaysPast": {
     "name": "Recollection of Days Past"
   },
+  "SongOfDaysPast": {
+    "name": "Song of Days Past"
+  },
   "LiyueHarborWharf": {
     "name": "Liyue Harbor Wharf"
   },
@@ -19300,6 +19771,18 @@
   },
   "ElementalTransfigurationOverloadBlessing": {
     "name": "การแปรธาตุ: พรโอเวอร์โหลด"
+  },
+  "Zeitlind": {
+    "name": "Zeitlind"
+  },
+  "ElementalTransfigurationBurningBlessing": {
+    "name": "การแปรธาตุ: พรติดไฟ"
+  },
+  "TheEyeOfIbniBelum": {
+    "name": "ดวงตาแห่ง Ibni-Belum"
+  },
+  "ElementalTransfigurationFrozenBlessing": {
+    "name": "การแปรธาตุ: พรแช่แข็ง"
   },
   "ElementalResonanceWovenIce": {
     "name": "Elemental Resonance: Woven Ice"
@@ -19574,6 +20057,12 @@
   "ReturnOfTheThreeMoons": {
     "name": "สามจันทราหวนคืน"
   },
+  "StreamingSong": {
+    "name": "Streaming Song"
+  },
+  "ToTheMoon": {
+    "name": "To the Moon"
+  },
   "Origin": {
     "name": "แรกเริ่ม"
   },
@@ -19838,8 +20327,11 @@
   "UnbreakableDurandarte": {
     "name": "ไร้พินาศ - Durandarte"
   },
-  "ExaiphanesBlade": {
-    "name": "Exaiphanes Blade"
+  "ExaiphanesBladeFirstLight": {
+    "name": "Exaiphanes Blade - ปฐมรัศมี"
+  },
+  "ExaiphanesBladeBrilliance": {
+    "name": "Exaiphanes Blade - ธารเรืองรอง"
   },
   "AdventurerCamp": {
     "name": "แคมป์ชั่วคราวของนักผจญภัย"
@@ -20168,6 +20660,33 @@
   "CrescentMoonSerenity": {
     "name": "ทิวทัศน์สงบแห่งจันทราใหม่"
   },
+  "AStayBeforeTheCurtainsRise": {
+    "name": "ที่พักพิงก่อนม่านเปิดฉาก"
+  },
+  "HospitalityInEveryDetail": {
+    "name": "การต้อนรับเพียบพร้อมด้วยพิธีรีตอง"
+  },
+  "AMomentOfQuietContemplation": {
+    "name": "ห้วงความคิดที่หยุดนิ่ง"
+  },
+  "CozyHomeByTheHearth": {
+    "name": "ที่พักพิงใต้แสงเตาผิงอันอบอุ่น"
+  },
+  "ACornerOfTheFrostboundCity": {
+    "name": "มุมหนึ่งของมหานครเหมันต์"
+  },
+  "SnowCoveredPond": {
+    "name": "สระน้ำน้อยที่หิมะปกคลุม"
+  },
+  "AFineVintageBrewedFromMemories": {
+    "name": "เครื่องดื่มชั้นเลิศที่บ่มจากความทรงจำ"
+  },
+  "StrongholdOfIronDiscipline": {
+    "name": "ค่ายบัญชาการดุจเหล็กกล้า"
+  },
+  "HomeInTheGlowOfLanterns": {
+    "name": "ที่พักพิงใต้แสงไฟสลัว"
+  },
   "TimberWallWithJadeEaves": {
     "name": "กำแพงหยก"
   },
@@ -20188,6 +20707,9 @@
   },
   "BasesCoolingSecret": {
     "name": "\"เคล็ดลับความเย็นของฐาน\""
+  },
+  "FrostPatternedWallOfTheGrandHall": {
+    "name": "\"ผนังลายน้ำค้างแข็งแห่งหอคอยสูง\""
   },
   "TraditionalCedarFlooring": {
     "name": "พื้นไม้หอมแบบดั้งเดิม"
@@ -20210,6 +20732,9 @@
   "BaseAlloyFlooring": {
     "name": "\"พื้นโลหะผสมของฐาน\""
   },
+  "GrandHallsUnadornedStone": {
+    "name": "\"หินเกลี้ยงแห่งหอคอยสูง\""
+  },
   "CheckeredCedarCeiling": {
     "name": "เพดานไม้ลายตาราง"
   },
@@ -20230,6 +20755,9 @@
   },
   "BasePaneledCeiling": {
     "name": "\"เพดานที่มั่นคงของฐาน\""
+  },
+  "GrandHallsOrderlyDome": {
+    "name": "\"หลังคาโดมระเบียบแห่งหอคอยสูง\""
   },
   "TwoTierCandleChandelier": {
     "name": "โคมไฟแชนเดอร์เลียเชิงเทียนสองชั้น"
@@ -20453,6 +20981,15 @@
   "BrightProspectsBrighterProfits": {
     "name": "\"เงินทองส่องประกาย\""
   },
+  "DreamsInTheDancingLight": {
+    "name": "\"แสงพลิ้วไหวส่องฝัน\""
+  },
+  "NightWindsRoamWithEveningStars": {
+    "name": "\"ลมยามค่ำคืนร่วมทางดาวยามราตรี\""
+  },
+  "FactoryFloorLampReliableIllumination": {
+    "name": "โคมไฟตั้งพื้นโรงงาน - \"แสงสว่างที่มั่นคง\""
+  },
   "EfflorescentIllumination": {
     "name": "\"กลีบดอกทอแสง\""
   },
@@ -20464,6 +21001,9 @@
   },
   "BasesSoftTranquility": {
     "name": "\"แสงพร่าอันสงบแห่งฐาน\""
+  },
+  "CrystallineSplendorOfTheGrandHall": {
+    "name": "\"สีสันคริสตัลแห่งหอคอยสูง\""
   },
   "NorthernBirchFoldingCounter": {
     "name": "เคาน์เตอร์ไม้เบิร์ชเข้ามุม"
@@ -20744,6 +21284,18 @@
   "CandlePerchTallSquareTable": {
     "name": "โต๊ะวางเทียนสี่เหลี่ยมทรงสูง"
   },
+  "TheaterMirrorGleamOfPassingShadows": {
+    "name": "กระจกโรงละคร - \"ประกายแสงชั่วพริบตา\""
+  },
+  "DiningRoundTableMirthfulFeast": {
+    "name": "โต๊ะกลมห้องอาหาร - \"งานเลี้ยงเปี่ยมสุข\""
+  },
+  "CourtLongTableQuietudeOfTheLongNight": {
+    "name": "โต๊ะยาวราชสำนัก - \"โต๊ะแห่งราตรีสงัด\""
+  },
+  "CourtRoundTableMomentOfRepose": {
+    "name": "โต๊ะกลมราชสำนัก - \"มุมพักผ่อนอันสงบ\""
+  },
   "BreezeBlessedBed": {
     "name": "เตียงพื้นเตี้ยทรงโบราณแห่งสายลม"
   },
@@ -20923,6 +21475,9 @@
   },
   "IndoorSeatClashingColors": {
     "name": "เก้าอี้ในร่ม - \"ศิลปะสีสันตัดกัน\""
+  },
+  "CourtChairDignifiedBearing": {
+    "name": "เก้าอี้ราชสำนัก - \"มั่นคงสง่าผ่าเผย\""
   },
   "NorthernStoneHearth": {
     "name": "เตาผิงหินแดนเหนือ"
@@ -21203,6 +21758,12 @@
   "IndoorRugWarmth": {
     "name": "พรมในห้อง - \"สีโทนอุ่น\""
   },
+  "TracesAlongTheEdges": {
+    "name": "\"ร่องรอยตามเส้นขอบ\""
+  },
+  "CourtCarpetWreathOfWhitePlumes": {
+    "name": "พรมราชสำนัก - \"ลวดลายวงแหวนขนนกขาว\""
+  },
   "VibrantPotBornInFlames": {
     "name": "แจกันดินเผาสุดบรรเจิด - \"ถือกำเนิดจากเปลวเพลิง\""
   },
@@ -21223,6 +21784,9 @@
   },
   "TallCappedSentinel": {
     "name": "\"ทหารหมวกทรงสูง\""
+  },
+  "RockPaperScissorsCompanion": {
+    "name": "\"นักเป่ายิ้งฉุบรุ่นคู่หู\""
   },
   "TrustyPortableLamp": {
     "name": "โคมที่ไม่เคยมอดดับ"
@@ -21512,6 +22076,21 @@
   "SteadyCompanionThroughDreams": {
     "name": "\"ห้วงนิทราเคียงคู่\""
   },
+  "TheaterOrnamentPrismaticFrostlight": {
+    "name": "ของประดับโรงละคร - \"แสงหักเหน้ำค้างแข็ง\""
+  },
+  "DiningBeverageDispenserBrimmingFragrance": {
+    "name": "ถังเครื่องดื่มร้านอาหาร - \"กลิ่นหอมขจรขจาย\""
+  },
+  "DiningBeverageDispenserBouquetAwaitingTheTap": {
+    "name": "ถังเครื่องดื่มร้านอาหาร - \"หอมกรุ่นพร้อมริน\""
+  },
+  "DiningTeapotFlavorSealedInCeladon": {
+    "name": "กาน้ำชาร้านอาหาร - \"ศิลาดลซ่อนรส\""
+  },
+  "DiningDrinkwareLinesTracedInGold": {
+    "name": "ถ้วยแก้วร้านอาหาร - \"เส้นสายขลิบทอง\""
+  },
   "RealizationsFromTheLandOfWisdom": {
     "name": "\"สำนึกของดินแดนแห่งวิสัยทัศน์\""
   },
@@ -21679,6 +22258,15 @@
   },
   "PureIntention": {
     "name": "\"เจตจำนงอันบริสุทธิ์\""
+  },
+  "TheaterPaintingSwirlingFrostFeathers": {
+    "name": "ภาพแขวนโรงละคร - \"ขนน้ำแข็งหมุนวน\""
+  },
+  "TheaterFireplaceSnowmeltWarmth": {
+    "name": "เตาผิงโรงละคร - \"ไออุ่นยามหิมะละลาย\""
+  },
+  "CourtPaintingBranchedLightning": {
+    "name": "ภาพแขวนราชสำนัก - \"กิ่งก้านสายฟ้า\""
   },
   "StrawHut": {
     "name": "กระท่อมหญ้าคา"
@@ -22505,6 +23093,12 @@
   "BasePillarUniversalBeacon": {
     "name": "เสาหลักของฐาน - \"สัญญาณอเนกประสงค์\""
   },
+  "TownFlooringSupport": {
+    "name": "พื้นในเมือง - \"การค้ำจุน\""
+  },
+  "MetalFloorIronRailsInFormation": {
+    "name": "พื้นโลหะ - \"เหล็กกล้าเรียงราย\""
+  },
   "LargeWinchandAxleCrane": {
     "name": "อุปกรณ์เพลาล้อยกของขนาดใหญ่"
   },
@@ -22525,6 +23119,18 @@
   },
   "SnezhnayanDwellingElegantCarvings": {
     "name": "บ้านใน Snezhnaya - \"งานแกะสลักอันงดงาม\""
+  },
+  "FlowingSweetness": {
+    "name": "\"ความหวานล้ำที่ไหลเวียน\""
+  },
+  "ConvergingTerrace": {
+    "name": "\"ขั้นบันไดแห่งการรวมตัว\""
+  },
+  "ShadeBeneathTheBreeze": {
+    "name": "\"เพิงรับลม\""
+  },
+  "UnarrangedMeeting": {
+    "name": "\"การพบปะที่ไม่ได้นัดหมาย\""
   },
   "BirdAndBlossomDesignFountain": {
     "name": "น้ำพุกลางสวน"
@@ -23627,6 +24233,12 @@
   "SmallStandingGlassDisplayCase": {
     "name": "ตู้โชว์โปร่งใสขนาดเล็กแบบตั้งพื้น"
   },
+  "TavernCabinetTheArtOfDisplay": {
+    "name": "ตู้ในร้านเหล้า - \"ปรัชญาการจัดเรียง\""
+  },
+  "MetalBookshelfVolumesInOrder": {
+    "name": "ชั้นหนังสือโลหะ - \"จัดเก็บเข้าหมวดหมู่\""
+  },
   "PoolOfSapphireGrace": {
     "name": "สระภูตเมฆา"
   },
@@ -23753,6 +24365,18 @@
   "OpenWide": {
     "name": "\"อ้าปากกว้าง!\""
   },
+  "TavernSignboardDailyMenu": {
+    "name": "ป้ายร้านเหล้า - \"เมนูประจำวัน\""
+  },
+  "TavernBarrelStoutStorage": {
+    "name": "ถังเหล้าในร้านเหล้า - \"เก็บรักษาแน่นหนา\""
+  },
+  "SteadySteps": {
+    "name": "\"ขั้นบันไดที่มั่นคง\""
+  },
+  "WarmthWithinTheGrainTrough": {
+    "name": "\"รางธัญพืชเก็บความร้อน\""
+  },
   "WeatheredBambooFence": {
     "name": "รั้วไม้ไผ่ทนสภาพอากาศ"
   },
@@ -23846,6 +24470,12 @@
   "TempleOpenworkRailing": {
     "name": "\"รั้วฉลุลายของวิหาร\""
   },
+  "FactoryRailingClearDemarcation": {
+    "name": "รั้วกั้นโรงงาน - \"กำหนดขอบเขตชัดเจน\""
+  },
+  "TownRailingProtectiveBorder": {
+    "name": "รั้วกั้นในเมือง - \"เกราะคุ้มภัย\""
+  },
   "SmoothWoodenBench": {
     "name": "ม้านั่งยาวไม้ผิวเรียบ"
   },
@@ -23917,6 +24547,15 @@
   },
   "TheLingeringWarmthOfTheWait": {
     "name": "\"ไออุ่นจากการรอคอย\""
+  },
+  "TavernStoolSteadyLanding": {
+    "name": "เก้าอี้ร้านเหล้า - \"ลงพื้นอย่างมั่นคง\""
+  },
+  "StableSupport": {
+    "name": "\"ที่ค้ำอันมั่นคง\""
+  },
+  "MetalSquareStoolOrderlyCaseFiles": {
+    "name": "เก้าอี้โลหะทรงเหลี่ยม - \"เก็บกวาดอย่างเป็นระเบียบ\""
   },
   "TwoStoryHilichurlSentryTower": {
     "name": "ป้อมรักษาการณ์ Hilichurl สองชั้น"
@@ -24013,6 +24652,12 @@
   },
   "UselessAdvice": {
     "name": "\"คำเตือนที่ไร้ประโยชน์\""
+  },
+  "DrapedSatin": {
+    "name": "\"ผ้าไหมเนื้อนุ่ม\""
+  },
+  "MetalLongTableASteadfastSurface": {
+    "name": "โต๊ะยาวโลหะ - \"สะสางคดีใหญ่\""
   },
   "WineShopDisplayCounterToYourHeartsContent": {
     "name": "ตู้โชว์ไวน์ - \"เครื่องดื่มที่รู้ใจนับร้อยแก้ว\""
@@ -24215,6 +24860,15 @@
   "SmallGaugePanelControlConsole": {
     "name": "\"หน้าปัด\" แผงควบคุมขนาดเล็ก"
   },
+  "MeasureOfTheFlow": {
+    "name": "\"มาตรวัดแยกกระแส\""
+  },
+  "WatchfulFieldkeeper": {
+    "name": "\"นักลาดตระเวนผู้คอยเฝ้าระวัง\""
+  },
+  "TavernCounterArcOfEncounters": {
+    "name": "เคาน์เตอร์บาร์ - \"ความโค้งแห่งการพานพบ\""
+  },
   "SirCapyOfTheLongIncisors": {
     "name": "\"อัศวินฟันยื่นขี้เซา\""
   },
@@ -24259,5 +24913,8 @@
   },
   "WhereFishSwimAndWatersSing": {
     "name": "\"ปลาแหวกว่ายและสายน้ำขับขาน\""
+  },
+  "AGiftForLiftingTheVeil": {
+    "name": "\"ของขวัญแห่งการเปิดเผยความจริง\""
   }
 }
