@@ -73,7 +73,7 @@ jobs:
           cd ../gh-pages
           git add --all .
           git commit -m "${{ steps.get-commit-msg.outputs.msg }}"
-          git push origin HEAD:actions/deploy-gh-pages --force
+          git push origin HEAD:refs/heads/actions/deploy-gh-pages --force
           gh pr create --base gh-pages --head actions/deploy-gh-pages --title '${{ steps.get-commit-msg.outputs.title-deploy }}' --body ''
         env:
           GH_TOKEN: ${{ github.token }}

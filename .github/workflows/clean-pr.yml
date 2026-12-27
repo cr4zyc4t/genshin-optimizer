@@ -2,7 +2,7 @@ name: Clean PR Deployment
 run-name: Clean deployment ${{ github.event.number }}${{ github.event.inputs.deployment_name }} - ${{ github.event.pull_request.title }}
 
 on:
-  pull_request_target:
+  pull_request:
     types: [closed]
   workflow_dispatch:
     inputs:

@@ -49,7 +49,7 @@ jobs:
       - name: Create PR
         run: |
           git status
-          git push origin HEAD:actions/new-release --force
+          git push origin HEAD:refs/heads/actions/new-release --force
           gh pr create --base $(git rev-parse --abbrev-ref HEAD) --head actions/new-release --title '${{ steps.get-commit-msg.outputs.title-release }}' --body '' --label release
         env:
           GH_TOKEN: ${{ github.token }}
