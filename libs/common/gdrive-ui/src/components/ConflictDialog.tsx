@@ -78,7 +78,7 @@ export function ConflictDialog({
 
         <Grid container spacing={2}>
           {/* Local Device Version */}
-          <Grid item xs={12} sm={6}>
+          <Grid size={{ xs: 12, sm: 6 }}>
             <Card
               variant="outlined"
               sx={{ height: '100%', borderColor: 'primary.main' }}
@@ -130,7 +130,7 @@ export function ConflictDialog({
                         <Typography
                           variant="caption"
                           color="text.secondary"
-                          display="block"
+                          sx={{ display: 'block' }}
                         >
                           {t('settings:conflictDialog.slotDetails', {
                             characters: slot?.characterCount ?? 0,
@@ -147,7 +147,7 @@ export function ConflictDialog({
           </Grid>
 
           {/* Cloud Backup Version */}
-          <Grid item xs={12} sm={6}>
+          <Grid size={{ xs: 12, sm: 6 }}>
             <Card
               variant="outlined"
               sx={{ height: '100%', borderColor: 'info.main' }}
@@ -199,7 +199,7 @@ export function ConflictDialog({
                         <Typography
                           variant="caption"
                           color="text.secondary"
-                          display="block"
+                          sx={{ display: 'block' }}
                         >
                           {t('settings:conflictDialog.slotDetails', {
                             characters: slot?.characterCount ?? 0,

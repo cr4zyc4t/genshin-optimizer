@@ -5,7 +5,7 @@ import type { SyncStatus } from '@genshin-optimizer/common/gdrive'
 import AccessTimeIcon from '@mui/icons-material/AccessTime'
 import CloudDoneIcon from '@mui/icons-material/CloudDone'
 import CloudOffIcon from '@mui/icons-material/CloudOff'
-import ErrorOutlineIcon from '@mui/icons-material/ErrorOutline'
+import ErrorOutlineIcon from '@mui/icons-material/ErrorOutlineOutlined'
 import WarningAmberIcon from '@mui/icons-material/WarningAmber'
 import {
   Chip,
